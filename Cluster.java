@@ -6,7 +6,7 @@ import java.io.Serializable;
 
 public class Cluster implements Serializable {
 
-    private static final long serialVersionUID = 1L;
+    private static final long serialVersionUID =1L;
 
     private Point centroid;
     private List<Point>members = new ArrayList<>();
@@ -17,7 +17,8 @@ public class Cluster implements Serializable {
 
     public Cluster(Point initialCentroid){
         if(initialCentroid != null){
-            this.centroid=new Point(-1,initialCentroid.getX(),initialCentroid.getY());
+            this.centroid=new Point(-1,
+                        initialCentroid.getX(),initialCentroid.getY());
         }
     }
 
@@ -29,6 +30,7 @@ public class Cluster implements Serializable {
 
     public void clear(){
         members.clear();
+
     }
 
     public void updateCentroid(){
@@ -44,12 +46,8 @@ public class Cluster implements Serializable {
         this.centroid=new Point(-1,sumX/members.size(),sumY/members.size());
     }
 
-    public Point getCentroid(){
-        return centroid;
-    }
+    public Point getCentroid(){return centroid;}
 
-    public List<Point> getMembers(){
-        return members;
-    }
+    public List<Point> getMembers(){return members;}
 
 }
