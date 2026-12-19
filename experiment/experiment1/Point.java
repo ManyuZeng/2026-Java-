@@ -1,0 +1,22 @@
+package Java.experiment.experiment1;
+
+public class Point {
+    private final int id;
+    private final double x;
+    private final double y;
+
+    public Point(int id,double x,double y){
+        this.id=id;
+        this.x=x;
+        this.y=y;
+    }
+    public int getId(){return id;}
+    public double getX(){return x;}
+    public double getY(){return y;}
+
+
+@Override 
+public String toString(){
+    return String.format("(%.1f,@.1f)",x,y);
+}
+}
